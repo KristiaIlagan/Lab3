@@ -17,7 +17,7 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             var useDynamic by rememberSaveable {
-                mutableStateOf(true)
+                mutableStateOf(false)
             }
 
             AppTheme(dynamicColor = useDynamic) {

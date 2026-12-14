@@ -5,25 +5,24 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.material3.darkColorScheme
 
-// Light Theme Colors
-private val primaryLight = Color(0xFF405D92)
+// Light Blue Theme
+private val primaryLight = Color(0xFF2563EB)
 private val onPrimaryLight = Color(0xFFFFFFFF)
-private val primaryContainerLight = Color(0xFFD8E2FF)
-private val onPrimaryContainerLight = Color(0xFF001A42)
+private val primaryContainerLight = Color(0xFFDBEAFE)
+private val onPrimaryContainerLight = Color(0xFF172554)
 
-private val secondaryContainerLight = Color(0xFFDCE2F9)
-private val tertiaryContainerLight = Color(0xFFFFDCC2)
+private val secondaryContainerLight = Color(0xFFE0F2FE)
+private val tertiaryContainerLight = Color(0xFFBFDBFE)
 
-// Dark Theme Colors
-private val primaryDark = Color(0xFFADC6FF)
-private val onPrimaryDark = Color(0xFF092F60)
-private val primaryContainerDark = Color(0xFF284777)
-private val onPrimaryContainerDark = Color(0xFFD8E2FF)
+// Dark Blue Theme
+private val primaryDark = Color(0xFF93C5FD)
+private val onPrimaryDark = Color(0xFF082F6B)
+private val primaryContainerDark = Color(0xFF1E40AF)
+private val onPrimaryContainerDark = Color(0xFFDBEAFE)
 
-private val secondaryContainerDark = Color(0xFF41475A)
-private val tertiaryContainerDark = Color(0xFF5A4130)
+private val secondaryContainerDark = Color(0xFF164E63)
+private val tertiaryContainerDark = Color(0xFF1E3A8A)
 
-// Light Color Scheme
 val LightColors = lightColorScheme(
     primary = primaryLight,
     onPrimary = onPrimaryLight,
@@ -33,7 +32,6 @@ val LightColors = lightColorScheme(
     tertiaryContainer = tertiaryContainerLight
 )
 
-// Dark Color Scheme
 val DarkColors = darkColorScheme(
     primary = primaryDark,
     onPrimary = onPrimaryDark,
